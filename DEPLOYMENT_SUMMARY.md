@@ -43,11 +43,13 @@ code-server      RUNNING
 
 #### Frontend (.env)
 ```
-REACT_APP_BACKEND_URL="http://localhost:8001"
+REACT_APP_BACKEND_URL=""
 VITE_SUPABASE_PROJECT_ID="sdmbninbccprgtbdvdqw"
 VITE_SUPABASE_PUBLISHABLE_KEY="[configured]"
 VITE_SUPABASE_URL="https://sdmbninbccprgtbdvdqw.supabase.co"
 ```
+
+**Note**: Backend URL is empty to use relative paths (same domain) for preview environment.
 
 #### Backend (.env)
 ```
